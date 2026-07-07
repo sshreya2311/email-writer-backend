@@ -1,0 +1,15 @@
+.ai-reply-button {
+    margin-right: 8px !important;
+    cursor: pointer !important;
+    user-select: none;
+    transition: all 0.2s ease;
+}
+
+.ai-reply-button:hover {
+    opacity: 0.9;
+}
+
+.ai-reply-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed !important;
+}
